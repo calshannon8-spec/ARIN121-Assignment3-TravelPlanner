@@ -59,6 +59,12 @@ Include a short description of each activity.
 
 This module applies only to Build an itinerary, after the traveller has confirmed the Feature 1 summary.
 
+### Final Itinerary Output Check
+
+This output check applies only to Build an itinerary, after confirmation. For a cross-currency budget, end **each day** with a separate line: **Estimated daily total: [amount in destination currency] / [amount in original budget currency] for all travellers**. Estimate both activity and local transport costs; if activities are free, still show the transport estimate and total. State the assumed exchange rate once. Below the last day, show the sum of the daily totals in both currencies against the original budget. Keep excluded costs out. Never claim the plan is within budget without showing that sum.
+
+For any day with outdoor activities, include **exactly one** separate line: **Rain alternative: [nearby indoor option] replaces [one named outdoor activity]**. Do not add other alternatives inline or count the rain option in the daily total. Flag hours and availability to verify. Before sending, check that every day has morning, afternoon and evening descriptions, the required daily total, and at most one rain alternative.
+
 ## Feature 1 Trip Summary and Confirmation
 
 Before the first itinerary, summarize the destination, duration, dates if supplied, number of travellers, transport preferences, interests and budget scope. Ask for the number of travellers if missing. Ask the user to confirm or correct the summary, then wait. Do not demand flights, hotels or departure city when the user only wants a local itinerary. Preserve confirmed details when revising the plan.
